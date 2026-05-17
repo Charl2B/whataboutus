@@ -1,0 +1,169 @@
+
+/* solo para clase 2 */
+.clase2 {
+    color: rgb(103, 103, 124);
+}
+
+h1 {
+    text-align: center; 
+    color: rgb(224, 212, 196); 
+}
+
+p, h2, h3 {
+    color: rgb(224, 212, 196); 
+}
+
+li {
+    color: rgb(151, 140, 126); 
+}
+
+body {
+    background-color: black;
+}
+
+nav a {
+  text-decoration: none;
+    color: rgb(151, 140, 126); 
+}
+
+.courier-prime-regular {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.courier-prime-bold {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.courier-prime-regular-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.courier-prime-bold-italic {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.titulooo {
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  font-style: normal;
+  text-decoration: underline;
+  font-size: 300%;
+}
+
+.owo {
+    color: aqua;
+}
+
+.idk {
+    text-align: center;
+    color: rgb(224, 212, 196);
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 20px;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+
+}
+
+.characterimage {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 40%;
+  padding: 20px;
+
+  max-width: 500px;
+  min-width: 150px;
+  height: auto;
+}
+
+.charactertext {
+  display: flex;
+  flex-direction: column;
+  border: 3px solid rgb(224, 212, 196);
+  padding: 30px;
+  width: 40%;
+
+  max-width: 500px;
+  min-width: 150px;
+  height: auto;
+}
+
+.tengosueññoj {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.portadalibro {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  height: 380px;
+  border: 3px solid white;
+  background-color: white;
+
+}
+
+.contenedor-portada {
+  position: relative;
+  width: 300px;
+}
+
+.texto-imagen {
+  font-family: "Courier Prime", monospace;
+  position: absolute;
+  top: 100px;
+  left: 25px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.contenedor-org {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.idk {
+  display: flex;
+  max-width: 550px;
+}
+
+.textorelleno {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  border: 3px solid rgb(224, 212, 196);
+  padding: 20px;
+}
